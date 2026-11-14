@@ -1,0 +1,72 @@
+{
+	"compiler": {
+		"version": "0.8.35+commit.47b9dedd"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "myString",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_myString",
+						"type": "string"
+					}
+				],
+				"name": "setNewValue",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Blockchain_Code/Examples/StringExample.sol": "StringSample"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Blockchain_Code/Examples/StringExample.sol": {
+			"keccak256": "0x9912c53f1d6d827a7f358234374b088aa70eabc9429c0dcbfa850b6e34a5b175",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://067a11005db3318df714924f7a3930cad59b734433f169c6a0054ecf178892e4",
+				"dweb:/ipfs/QmdSSSmQuM9ChsDsP6XHhodSntPnGWoRDUej2ZNW5xyiK9"
+			]
+		}
+	},
+	"version": 1
+}

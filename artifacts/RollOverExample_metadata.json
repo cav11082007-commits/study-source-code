@@ -1,0 +1,73 @@
+{
+	"compiler": {
+		"version": "0.8.0+commit.c7dfd78e"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "descrement",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "increment",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "myUint8",
+				"outputs": [
+					{
+						"internalType": "uint8",
+						"name": "",
+						"type": "uint8"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Blockchain_Code/Examples/RollOverExampleV8.sol": "RollOverExample"
+		},
+		"evmVersion": "istanbul",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Blockchain_Code/Examples/RollOverExampleV8.sol": {
+			"keccak256": "0x8b107953e0b232a3989d20286100d5f1174f9814fd65b9b36ee026a4cb68b3cc",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://c0385f9d078ebebf3cc508a315f11e920938740b3aee16a134e093d3d33e5f24",
+				"dweb:/ipfs/QmT2kPpTpkn74JJdJBZR7H8HwtpmRJNfDnZKWLJa3aCxxd"
+			]
+		}
+	},
+	"version": 1
+}

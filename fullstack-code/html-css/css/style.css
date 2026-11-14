@@ -1,0 +1,19 @@
+/* Nếu dùng class thì khai báo phải .class: Dùng được cho nhiều thẻ */
+.title {
+    color: red;
+    font-size: 32px;
+    text-align: center;
+}
+
+/* Nếu muốn áp dụng cho thẻ riêng thì cú pháp tag { } */
+h2 {
+    color: red;
+    font-size: 32px;
+
+}
+
+/* Nếu muốn theo id selector : Có dấu # , #mainTitle {}*/
+#mainTitle {
+    color: green;
+    font-weight: bold;
+}

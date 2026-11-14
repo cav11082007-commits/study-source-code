@@ -1,0 +1,72 @@
+{
+	"compiler": {
+		"version": "0.8.35+commit.47b9dedd"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "myUint",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_myUint",
+						"type": "uint256"
+					}
+				],
+				"name": "setNewValue",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Blockchain_Code/IntergerSample.sol": "IntergerExample"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Blockchain_Code/IntergerSample.sol": {
+			"keccak256": "0x8269d26f72f58f74da8779d33fdd5fd017b4dd1ea34dd06c0b0ee6910bcced0e",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://3956cfef76acff5435153d2a34011349c1775e6f8bf0fd3f672e62b5e922a5d9",
+				"dweb:/ipfs/QmaMJ2KN96F5g5vqB8yjRjFgoKDWk82vqku7QjF3iGfPoT"
+			]
+		}
+	},
+	"version": 1
+}

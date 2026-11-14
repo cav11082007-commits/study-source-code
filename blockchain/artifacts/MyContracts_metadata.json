@@ -1,0 +1,59 @@
+{
+	"compiler": {
+		"version": "0.8.35+commit.47b9dedd"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "myStr",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"artifacts/MyContracts.sol": "MyContracts"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"artifacts/MyContracts.sol": {
+			"keccak256": "0xfc6491229ab37deb239cb5d4f9be7f2e81ec0c3f534849d009a45428f05e1231",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://2f9fb9d60e57ced0e073afdbddfe16f93ed82463ec216f45538b2d0b18fde92e",
+				"dweb:/ipfs/Qmf9RV1mGaPtUUsX3cY2iEVxTuP3vvjyT4gnQCrQVTEtsy"
+			]
+		}
+	},
+	"version": 1
+}
