@@ -1,1 +1,0 @@
-cat("Std dev: ",sd(score)^2,"\n")
