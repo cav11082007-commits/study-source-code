@@ -1,0 +1,121 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="../css/style.css" />
+        <!--rel: reletionship
+    href : hyperlink reference-->
+    </head>
+
+    <body>
+        <h1 class="title">Ca Anh Vũ</h1>
+    </body>
+    <!-- Nhập tên -->
+    <form>
+        <label for="name">Name</label>
+        <input type="text" id="name" />
+    </form>
+    <!-- Nhập mật khẩu  -->
+    <form>
+        <label for="password">Password</label>
+        <input type="password" id="password" />
+    </form>
+    <!-- Nhập Email -->
+    <form>
+        <label for="email">Email</label>
+        <input type="email" id="email" />
+    </form>
+    <!-- Không có chức năng gì, tương tự text -->
+    <form>
+        <label for="datetime">datetime</label>
+        <input id="datetime" type="datetime" />
+    </form>
+    <!-- Nhập ngày, tháng, năm - ƯU TIÊN -->
+    <form>
+        <label for="date">Date</label>
+        <input type="date" id="date" />
+    </form>
+    <!-- Nhập tháng, năm -->
+    <form>
+        <label for="month">Month</label>
+        <input type="month" id="month" />
+    </form>
+    <!-- Nhập tuần thứ mấy trong năm, năm -->
+    <form>
+        <label for="week">Week</label>
+        <input id="week" type="week" />
+    </form>
+    <!-- Nhập thời gian trên máy hiện tại kèm ngày, tháng, năm - ƯU TIÊN -->
+    <form>
+        <label for="date-time-local">Time on local</label>
+        <input id="date-time-local" type="datetime-local" />
+    </form>
+    <!-- Chỉ được nhập number vào trong ô  -->
+    <form>
+        <label for="number">Number</label>
+        <input id="number" type="number" />
+    </form>
+    <!-- Show us an element to pull  -->
+    <form>
+        <label for="range">range</label>
+        <input id="range" type="range" />
+    </form>
+    <!-- Show us a file upload button, basically it permit only one file  -->
+    <form>
+        <label for="file">Upload File</label>
+        <input id="file" type="file" />
+    </form>
+    <!-- Show us a button  -->
+    <form>
+        <label for="button">Button</label>
+        <input id="button" type="submit" />
+    </form>
+    <!-- Like type="submit" -->
+    <button>Button</button>
+
+    <form>
+        <label for="radio">Radio</label>
+        <input id="radio" type="radio" />
+    </form>
+    <!-- Applied Exercise  -->
+    <form>
+        <h1>Gioi tinh</h1>
+        <!-- Add name part to element help us to choose only one which has the same name part  -->
+        <label for="male">Male</label>
+        <input id="male" type="radio" name="sex" />
+        <label for="female">female</label>
+        <input id="female" type="radio" name="sex" />
+    </form>
+    <!-- Applied Exercise  -->
+    <form>
+        <h1>So thich an uong</h1>
+        <!-- Checkbox type can be choosen multiple despite having the same name ="enjoy"  -->
+        <label for="male">Coffee</label>
+        <input id="male" type="checkbox" name="enjoy" />
+        <label for="female">Matcha Latte</label>
+        <input id="female" type="checkbox" name="enjoy" />
+    </form>
+    <br>
+    <h1>Chon So Thich DropDown Tag</h1>
+    <!-- Option drops down  -->
+    <form>
+        <select>
+        <label>Chon So Thich</label>   
+        <option>An Uong</option>
+        <option>Choi game</option>
+        <option>Di hoc</option>
+        <select/>
+    </form>
+
+    <form>
+        <label>Email</label> 
+        <input placeholder="admin@gmail.com">
+    </form>
+
+    <!-- Range with limit  -->
+    <form>
+        <label for="range_limit">Range</label>
+        <input id="range_limit" type="range" min="10" max="100" value="20"> <!-- value là giá trị khởi đầu cho pull bar-->
+    </form>
+</html>
