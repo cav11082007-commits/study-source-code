@@ -1,67 +1,64 @@
 <!-- Tạo bảng trong HTML -->
 
 <html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            th,
+            td {
+                border: 1px solid #000;
+            }
+        </style>
+    </head>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-        th,
-        td {
-            border: 1px solid #000
-        }
-    </style>
-</head>
+    <body>
+        <ul type="1">
+            <!-- ul: Unordered list, danh sachs không có thứ tự -->
+            <p>Thẻ ul</p>
+            <li>Sữa</li>
+            <li>Nước suỗi</li>
+            <li>Nước trà</li>
+        </ul>
 
-<body>
-    <ul type="1">
-        <!-- Không có gì thay đổi khi thêm type="1" -->
-        <p>Thẻ ul</p>
-        <li>Sữa</li>
-        <li>Nước suỗi</li>
-        <li>Nước trà</li>
-    </ul>
+        <ol start="2" reversed>
+            <!-- ol: Ordered list -->
+            <p>Thẻ ol</p>
+            <li>Sữa</li>
+            <li>Nước suỗi</li>
+            <li>Nước trà</li>
+        </ol>
+        <table>
+            <thead>
+                <th>Môn học</th>
+                <th>Tên HS</th>
+                <th>Điểm</th>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Html</td>
+                    <td>AAA</td>
+                    <td>500</td>
+                </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td>BBB</td>
+                    <td>400</td>
+                </tr>
+                <tr>
+                    <td>javascript</td>
+                    <td>CCC</td>
+                    <td>100</td>
+                </tr>
+            </tbody>
 
-    <ol start="2" reversed>
-        <p>Thẻ ol</p>
-        <li>Sữa</li>
-        <li>Nước suỗi</li>
-        <li>Nước trà</li>
-    </ol>
-    <table>
-        <thead>
-            <th>Môn học</th>
-            <th>Tên HS</th>
-            <th>Điểm</th>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Html</td>
-                <td>AAA</td>
-                <td>500</td>
-            </tr>
-            <tr>
-                <td>CSS</td>
-                <td>BBB</td>
-                <td>400</td>
-            </tr>
-            <tr>
-                <td>javascript</td>
-                <td>CCC</td>
-                <td>100</td>
-            </tr>
-        </tbody>
-
-        <tfoot>
-            <tr>
-                <td>Điểm tổng cộng</td>
-                <td colspan="2">1000</td>
-            </tr>
-        </tfoot>
-    </table>
-
-
-</body>
-
+            <tfoot>
+                <tr>
+                    <td>Điểm tổng cộng</td>
+                    <td colspan="2">1000</td>
+                </tr>
+            </tfoot>
+        </table>
+    </body>
 </html>
