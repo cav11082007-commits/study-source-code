@@ -1,0 +1,23 @@
+:root {
+    --my-color: green;
+    --my-fontSize: 100px;
+}
+
+
+h1 {
+    color: var(--my-color);
+    font-size: var(--my-fontSize)
+}
+
+h2 {
+    color: var(--my-color)
+}
+
+/* --new-color không được áp dụng
+/* h3 {
+    --new-color: red color:var(--new-color)
+}
+
+h4 {
+    color: var(--new-color) Không được áp dụng
+} */

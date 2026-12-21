@@ -1,0 +1,38 @@
+/* 
+/* Absolute Units: Đơn vị tuyệt đối                  */
+/* 1 inch = 2.54cm = 96px
+1px = 1 pixel = 1/96 inch
+1pt points 1pt = 1/72 inch */
+/* Relative Units: Đơn vị tương đối (là đơn vị phụ thuộc vào kích thước của thiết lập thẻ khác, hay thành phần khác  */
+/* % sex phụ thuộc vào thẻ cha của nó gần nhất
+em phụ thuộc vào font-size của thẻ cha gần nhất có thuộc tính font-size
+rem phụ thuộc vào font-size của thẻ html 
+vh: view height là chiều cao của trình duyệt, ví dụ: 100% là chiếm hết chiều cao của trang
+vw: view width là chiều ngang của trình duyệt, ví dụ: 100% là chiếm hết chiều ngang của trình duyệt
+vmin: Chiều có kích thước nhỏ nhất; vd 1vmin sẽ là 1% kích thước của chiều nhỏ hơn của trình duyệt
+vmax: Ngược lại
+*/
+
+html {
+    font-size: 20px
+}
+
+h1 {
+    font-size: 2rem,
+}
+
+/* Phụ thuộc vào font-size của thằng cha gần nhất, ví dụ trong trường hợp này là font-size của box-2 */
+
+.box-2 {
+    width: 1vmax;
+    height: 1vmin;
+    font-size: 20px;
+}
+
+.box {
+    background-color: red;
+    font-size: 40px
+        /* width: 50%;
+    height: 500px;
+    background-color: red; */
+}
